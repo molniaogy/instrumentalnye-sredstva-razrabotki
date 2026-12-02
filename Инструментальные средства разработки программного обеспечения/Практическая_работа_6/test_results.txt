@@ -1,0 +1,73 @@
+Windows 10.0.22631.0 | PowerShell 7.6.9 | Python 3.12.16
+
+Команда: .\.venv\Scripts\python.exe check_product.py
+
+Библиотека пуста? False
+Всего копий: 6
+Книги Достоевского: [Book('Преступление и наказание', 'Достоевский'), Book('Идиот', 'Достоевский')]
+Книги 1860–1870: [Book('Война и мир', 'Толстой'), Book('Преступление и наказание', 'Достоевский'), Book('Идиот', 'Достоевский')]
+Удаляем 'Идиот': True
+Библиотека пуста после удаления? False
+
+Код завершения: 0
+
+Windows 10.0.22631.0 | PowerShell 7.6.9 | Python 3.12.16
+
+Команда: .\.venv\Scripts\python.exe -m pytest -v
+
+============================= test session starts =============================
+platform win32 -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\GAMER\AppData\Local\Temp\practice6-766abf\pytest_lab\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\GAMER\AppData\Local\Temp\practice6-766abf\pytest_lab
+configfile: pytest.ini
+collecting ... collected 15 items
+
+test_library.py::test_book_creation PASSED                               [  6%]
+test_library.py::test_add_book PASSED                                    [ 13%]
+test_library.py::test_remove_book PASSED                                 [ 20%]
+test_library.py::test_find_by_year_range[1990-2005-1] PASSED             [ 26%]
+test_library.py::test_find_by_year_range[2000-2010-2] PASSED             [ 33%]
+test_library.py::test_find_by_year_range[2010-2020-2] PASSED             [ 40%]
+test_library.py::test_find_by_year_range[2021-2030-0] PASSED             [ 46%]
+test_library.py::test_find_by_year_range[2000-2000-1] PASSED             [ 53%]
+test_library.py::test_book_empty_title_raises PASSED                     [ 60%]
+test_library.py::test_book_negative_year_raises PASSED                   [ 66%]
+test_library.py::test_find_by_year_range_invalid_range_raises PASSED     [ 73%]
+test_library.py::test_add_non_book_raises PASSED                         [ 80%]
+test_library.py::test_total_copies_large_library PASSED                  [ 86%]
+test_library.py::test_find_by_author_case_insensitive PASSED             [ 93%]
+test_library.py::test_remove_nonexistent_book_returns_false PASSED       [100%]
+
+============================= 15 passed in 0.12s ==============================
+
+Код завершения: 0
+
+Windows 10.0.22631.0 | PowerShell 7.6.9 | Python 3.12.16
+
+Команда: .\.venv\Scripts\python.exe -m pytest -v -m "not slow"
+
+============================= test session starts =============================
+platform win32 -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\GAMER\AppData\Local\Temp\practice6-766abf\pytest_lab\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\GAMER\AppData\Local\Temp\practice6-766abf\pytest_lab
+configfile: pytest.ini
+collecting ... collected 15 items / 1 deselected / 14 selected
+
+test_library.py::test_book_creation PASSED                               [  7%]
+test_library.py::test_add_book PASSED                                    [ 14%]
+test_library.py::test_remove_book PASSED                                 [ 21%]
+test_library.py::test_find_by_year_range[1990-2005-1] PASSED             [ 28%]
+test_library.py::test_find_by_year_range[2000-2010-2] PASSED             [ 35%]
+test_library.py::test_find_by_year_range[2010-2020-2] PASSED             [ 42%]
+test_library.py::test_find_by_year_range[2021-2030-0] PASSED             [ 50%]
+test_library.py::test_find_by_year_range[2000-2000-1] PASSED             [ 57%]
+test_library.py::test_book_empty_title_raises PASSED                     [ 64%]
+test_library.py::test_book_negative_year_raises PASSED                   [ 71%]
+test_library.py::test_find_by_year_range_invalid_range_raises PASSED     [ 78%]
+test_library.py::test_add_non_book_raises PASSED                         [ 85%]
+test_library.py::test_find_by_author_case_insensitive PASSED             [ 92%]
+test_library.py::test_remove_nonexistent_book_returns_false PASSED       [100%]
+
+====================== 14 passed, 1 deselected in 0.11s =======================
+
+Код завершения: 0
