@@ -22,3 +22,11 @@ python -m venv .venv
 ## Исходные материалы
 
 [Практическая работа № 6](https://github.com/AlexSkoruk/Novosibirsk-Machine-Building-College/blob/main/Software%20development%20tools%20(ISRPO)/%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B0/%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%20%E2%84%966.docx) содержит готовый код библиотеки, сценарий ручной проверки и примеры тестов.
+
+## Иллюстрации запуска в Windows
+
+Панель задач на этих изображениях добавлена при редактировании.
+
+- [Ручная проверка](screenshots/examples/03_manual_check-taskbar.png)
+- [Полный прогон](screenshots/examples/04_all_15_tests-taskbar.png)
+- [Прогон без slow](screenshots/examples/05_without_slow-taskbar.png)
